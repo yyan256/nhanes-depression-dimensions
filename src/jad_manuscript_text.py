@@ -469,8 +469,8 @@ DECLARATIONS = [
     ("h1", "Data availability"),
     ("p", "The NHANES data analysed in this study are publicly available from the National "
           "Center for Health Statistics (https://www.cdc.gov/nchs/nhanes/). The analysis code "
-          "and derived result tables are available from the corresponding author on reasonable "
-          "request."),
+          "and derived result tables are publicly available at "
+          "https://github.com/yyan256/nhanes-depression-dimensions"),
     ("h1", "Acknowledgements"),
     ("p", "The authors thank the National Center for Health Statistics and the NHANES "
           "participants for making these data available."),
