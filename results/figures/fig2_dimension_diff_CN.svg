@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 428" width="100%" font-family="system-ui,sans-serif">
+<rect width="780" height="428" fill="#fff"/>
+<text x="22" y="32" font-size="17" font-weight="600" fill="#0d5c63">图2 营养素与抑郁维度的差异化关联（认知−躯体）</text>
+<text x="22" y="52" font-size="12" fill="#666">β_diff（标准化结局）· * 表示经 BH-FDR 校正 q&lt;0.05 · 正值为躯体偏向，负值为认知偏向 · N=30,361</text>
+<line x1="270.0" y1="62" x2="270.0" y2="374" stroke="#999" stroke-dasharray="4 3"/>
+<text x="100" y="80" font-size="13" text-anchor="end" fill="#222">维生素B6</text>
+<line x1="270.0" y1="76" x2="146.92307692307693" y2="76" stroke="#14919b" stroke-width="2"/>
+<circle cx="146.92307692307693" cy="76" r="4.5" fill="#14919b"/>
+<text x="436" y="80" font-size="11" fill="#14919b">-0.0078</text>
+<text x="100" y="106" font-size="13" text-anchor="end" fill="#222">维生素B12</text>
+<line x1="270.0" y1="102" x2="181.8040770404813" y2="102" stroke="#c0392b" stroke-width="2"/>
+<circle cx="181.8040770404813" cy="102" r="4.5" fill="#c0392b"/>
+<text x="436" y="106" font-size="11" fill="#c0392b">-0.0056 *</text>
+<text x="100" y="132" font-size="13" text-anchor="end" fill="#222">锌</text>
+<line x1="270.0" y1="128" x2="241.05140308451973" y2="128" stroke="#14919b" stroke-width="2"/>
+<circle cx="241.05140308451973" cy="128" r="4.5" fill="#14919b"/>
+<text x="436" y="132" font-size="11" fill="#14919b">-0.0018</text>
+<text x="100" y="158" font-size="13" text-anchor="end" fill="#222">铁</text>
+<line x1="270.0" y1="154" x2="258.4747200731017" y2="154" stroke="#14919b" stroke-width="2"/>
+<circle cx="258.4747200731017" cy="154" r="4.5" fill="#14919b"/>
+<text x="436" y="158" font-size="11" fill="#14919b">-0.0007</text>
+<text x="100" y="184" font-size="13" text-anchor="end" fill="#222">钙</text>
+<line x1="270.0" y1="180" x2="269.4322117600305" y2="180" stroke="#14919b" stroke-width="2"/>
+<circle cx="269.4322117600305" cy="180" r="4.5" fill="#14919b"/>
+<text x="436" y="184" font-size="11" fill="#14919b">-0.0000</text>
+<text x="100" y="210" font-size="13" text-anchor="end" fill="#222">钠</text>
+<line x1="270.0" y1="206" x2="269.58475264842684" y2="206" stroke="#c0392b" stroke-width="2"/>
+<circle cx="269.58475264842684" cy="206" r="4.5" fill="#c0392b"/>
+<text x="436" y="210" font-size="11" fill="#c0392b">-0.0000 *</text>
+<text x="100" y="236" font-size="13" text-anchor="end" fill="#222">钾</text>
+<line x1="270.0" y1="232" x2="270.4848332648567" y2="232" stroke="#c0392b" stroke-width="2"/>
+<circle cx="270.4848332648567" cy="232" r="4.5" fill="#c0392b"/>
+<text x="436" y="236" font-size="11" fill="#c0392b">+0.0000 *</text>
+<text x="100" y="262" font-size="13" text-anchor="end" fill="#222">镁</text>
+<line x1="270.0" y1="258" x2="273.8081513966867" y2="258" stroke="#c0392b" stroke-width="2"/>
+<circle cx="273.8081513966867" cy="258" r="4.5" fill="#c0392b"/>
+<text x="436" y="262" font-size="11" fill="#c0392b">+0.0002 *</text>
+<text x="100" y="288" font-size="13" text-anchor="end" fill="#222">维生素C</text>
+<line x1="270.0" y1="284" x2="274.2374581332004" y2="284" stroke="#c0392b" stroke-width="2"/>
+<circle cx="274.2374581332004" cy="284" r="4.5" fill="#c0392b"/>
+<text x="436" y="288" font-size="11" fill="#c0392b">+0.0003 *</text>
+<text x="100" y="314" font-size="13" text-anchor="end" fill="#222">维生素D</text>
+<line x1="270.0" y1="310" x2="288.6918830831281" y2="310" stroke="#14919b" stroke-width="2"/>
+<circle cx="288.6918830831281" cy="310" r="4.5" fill="#14919b"/>
+<text x="436" y="314" font-size="11" fill="#14919b">+0.0012</text>
+<text x="100" y="340" font-size="13" text-anchor="end" fill="#222">维生素E</text>
+<line x1="270.0" y1="336" x2="300.04909258357026" y2="336" stroke="#14919b" stroke-width="2"/>
+<circle cx="300.04909258357026" cy="336" r="4.5" fill="#14919b"/>
+<text x="436" y="340" font-size="11" fill="#14919b">+0.0019</text>
+<text x="100" y="366" font-size="13" text-anchor="end" fill="#222">膳食纤维</text>
+<line x1="270.0" y1="362" x2="340.3781629429399" y2="362" stroke="#c0392b" stroke-width="2"/>
+<circle cx="340.3781629429399" cy="362" r="4.5" fill="#c0392b"/>
+<text x="436" y="366" font-size="11" fill="#c0392b">+0.0045 *</text>
+<text x="22" y="414" font-size="11" fill="#888">调整：年龄·性别·种族·收入比·BMI·吸烟·饮酒·周期；权重 WTDRD1</text>
+</svg>
