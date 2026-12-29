@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 398" width="100%" font-family="system-ui,sans-serif">
+<rect width="780" height="398" fill="#fff"/>
+<text x="22" y="30" font-size="16" font-weight="600" fill="#0d5c63">Sensitivity: single-day vs two-day mean dietary intake</text>
+<text x="22" y="50" font-size="12" fill="#666">β_diff (cognitive − somatic), teal=DR1 (day1), red=DR1+DR2 mean; FDR q&lt;0.05 marked</text>
+<line x1="265.0" y1="62" x2="265.0" y2="350" stroke="#999" stroke-dasharray="4 3"/>
+<text x="80" y="78" font-size="12" text-anchor="end" fill="#222">VB6</text>
+<circle cx="119.2" cy="74" r="4" fill="#14919b"/>
+<circle cx="350.8" cy="85" r="4" fill="#c0392b"/>
+<text x="80" y="102" font-size="12" text-anchor="end" fill="#222">VB12</text>
+<circle cx="160.5" cy="98" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="187.8" cy="109" r="4" fill="#c0392b"/>
+<text x="80" y="126" font-size="12" text-anchor="end" fill="#222">ZINC</text>
+<circle cx="230.7" cy="122" r="4" fill="#14919b"/>
+<circle cx="279.4" cy="133" r="4" fill="#c0392b"/>
+<text x="80" y="150" font-size="12" text-anchor="end" fill="#222">IRON</text>
+<circle cx="251.3" cy="146" r="4" fill="#14919b"/>
+<circle cx="297.3" cy="157" r="4" fill="#c0392b"/>
+<text x="80" y="174" font-size="12" text-anchor="end" fill="#222">CALC</text>
+<circle cx="264.3" cy="170" r="4" fill="#14919b"/>
+<circle cx="263.4" cy="181" r="4" fill="#c0392b" stroke="#0d5c63" stroke-width="1.5"/>
+<text x="80" y="198" font-size="12" text-anchor="end" fill="#222">SODI</text>
+<circle cx="264.5" cy="194" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="264.5" cy="205" r="4" fill="#c0392b"/>
+<text x="80" y="222" font-size="12" text-anchor="end" fill="#222">POTA</text>
+<circle cx="265.6" cy="218" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="265.5" cy="229" r="4" fill="#c0392b"/>
+<text x="80" y="246" font-size="12" text-anchor="end" fill="#222">MAGN</text>
+<circle cx="269.5" cy="242" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="270.9" cy="253" r="4" fill="#c0392b" stroke="#0d5c63" stroke-width="1.5"/>
+<text x="80" y="270" font-size="12" text-anchor="end" fill="#222">VC</text>
+<circle cx="270.0" cy="266" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="269.5" cy="277" r="4" fill="#c0392b"/>
+<text x="80" y="294" font-size="12" text-anchor="end" fill="#222">VD</text>
+<circle cx="287.1" cy="290" r="4" fill="#14919b"/>
+<circle cx="282.7" cy="301" r="4" fill="#c0392b"/>
+<text x="80" y="318" font-size="12" text-anchor="end" fill="#222">ATOC</text>
+<circle cx="300.6" cy="314" r="4" fill="#14919b"/>
+<circle cx="276.1" cy="325" r="4" fill="#c0392b"/>
+<text x="80" y="342" font-size="12" text-anchor="end" fill="#222">FIBE</text>
+<circle cx="348.4" cy="338" r="4" fill="#14919b" stroke="#0d5c63" stroke-width="1.5"/>
+<circle cx="356.4" cy="349" r="4" fill="#c0392b" stroke="#0d5c63" stroke-width="1.5"/>
+<text x="22" y="384" font-size="11" fill="#888">ring = FDR q&lt;0.05; N=30,361</text>
+</svg>
