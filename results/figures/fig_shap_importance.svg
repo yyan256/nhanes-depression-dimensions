@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 432" width="100%" font-family="system-ui,sans-serif">
+<rect width="780" height="432" fill="#ffffff"/>
+<text x="22" y="32" font-size="16" font-weight="600" fill="#0d5c63">XGBoost + SHAP: nutrient importance by depression dimension</text>
+<text x="22" y="52" font-size="12" fill="#666">mean(|SHAP|), standardized features; teal=somatic, red=cognitive-affective</text>
+<text x="240" y="87" font-size="12" text-anchor="end" fill="#222">ATOC</text>
+<rect x="250" y="74" width="363.4" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="85" width="256.7" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="113" font-size="12" text-anchor="end" fill="#222">IRON</text>
+<rect x="250" y="100" width="278.0" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="111" width="192.3" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="139" font-size="12" text-anchor="end" fill="#222">CALC</text>
+<rect x="250" y="126" width="325.1" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="137" width="243.5" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="165" font-size="12" text-anchor="end" fill="#222">POTA</text>
+<rect x="250" y="152" width="303.8" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="163" width="234.6" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="191" font-size="12" text-anchor="end" fill="#222">VB12</text>
+<rect x="250" y="178" width="227.6" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="189" width="203.2" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="217" font-size="12" text-anchor="end" fill="#222">VC</text>
+<rect x="250" y="204" width="240.4" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="215" width="224.5" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="243" font-size="12" text-anchor="end" fill="#222">VB6</text>
+<rect x="250" y="230" width="295.1" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="241" width="282.4" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="269" font-size="12" text-anchor="end" fill="#222">MAGN</text>
+<rect x="250" y="256" width="316.3" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="267" width="309.4" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="295" font-size="12" text-anchor="end" fill="#222">FIBE</text>
+<rect x="250" y="282" width="293.8" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="293" width="309.2" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="321" font-size="12" text-anchor="end" fill="#222">VD</text>
+<rect x="250" y="308" width="177.5" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="319" width="196.8" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="347" font-size="12" text-anchor="end" fill="#222">ZINC</text>
+<rect x="250" y="334" width="209.1" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="345" width="327.4" height="9" fill="#c0392b" rx="2"/>
+<text x="240" y="373" font-size="12" text-anchor="end" fill="#222">SODI</text>
+<rect x="250" y="360" width="262.2" height="9" fill="#14919b" rx="2"/>
+<rect x="250" y="371" width="391.3" height="9" fill="#c0392b" rx="2"/>
+<text x="22" y="418" font-size="11" fill="#888">Sorted by (somatic - cognitive) SHAP importance; N=30,361, SHAP n=6000</text>
+</svg>
