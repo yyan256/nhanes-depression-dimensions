@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 442" width="100%" font-family="system-ui,sans-serif">
+<rect width="760" height="442" fill="#ffffff"/>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#0d5c63">图1a 营养素与躯体维度关联</text>
+<text x="24" y="54" font-size="12" fill="#666">Standardized β (per SD nutrient density)</text>
+<line x1="559.1" y1="60" x2="559.1" y2="382" stroke="#999" stroke-dasharray="4 3"/>
+<text x="290" y="84" font-size="12" text-anchor="end" fill="#222">FIBE</text>
+<line x1="559.1" y1="80" x2="359.8" y2="80" stroke="#14919b" stroke-width="2"/>
+<circle cx="359.8" cy="80" r="4" fill="#14919b"/>
+<text x="704" y="84" font-size="11" fill="#14919b">-0.0115</text>
+<text x="290" y="110" font-size="12" text-anchor="end" fill="#222">ZINC</text>
+<line x1="559.1" y1="106" x2="442.9" y2="106" stroke="#14919b" stroke-width="2"/>
+<circle cx="442.9" cy="106" r="4" fill="#14919b"/>
+<text x="704" y="110" font-size="11" fill="#14919b">-0.0067</text>
+<text x="290" y="136" font-size="12" text-anchor="end" fill="#222">VB12</text>
+<line x1="559.1" y1="132" x2="667.5" y2="132" stroke="#14919b" stroke-width="2"/>
+<circle cx="667.5" cy="132" r="4" fill="#14919b"/>
+<text x="704" y="136" font-size="11" fill="#14919b">+0.0063</text>
+<text x="290" y="162" font-size="12" text-anchor="end" fill="#222">IRON</text>
+<line x1="559.1" y1="158" x2="473.6" y2="158" stroke="#14919b" stroke-width="2"/>
+<circle cx="473.6" cy="158" r="4" fill="#14919b"/>
+<text x="704" y="162" font-size="11" fill="#14919b">-0.0050</text>
+<text x="290" y="188" font-size="12" text-anchor="end" fill="#222">ATOC</text>
+<line x1="559.1" y1="184" x2="484.7" y2="184" stroke="#14919b" stroke-width="2"/>
+<circle cx="484.7" cy="184" r="4" fill="#14919b"/>
+<text x="704" y="188" font-size="11" fill="#14919b">-0.0043</text>
+<text x="290" y="214" font-size="12" text-anchor="end" fill="#222">VD</text>
+<line x1="559.1" y1="210" x2="508.0" y2="210" stroke="#14919b" stroke-width="2"/>
+<circle cx="508.0" cy="210" r="4" fill="#14919b"/>
+<text x="704" y="214" font-size="11" fill="#14919b">-0.0030</text>
+<text x="290" y="240" font-size="12" text-anchor="end" fill="#222">VB6</text>
+<line x1="559.1" y1="236" x2="525.6" y2="236" stroke="#14919b" stroke-width="2"/>
+<circle cx="525.6" cy="236" r="4" fill="#14919b"/>
+<text x="704" y="240" font-size="11" fill="#14919b">-0.0019</text>
+<text x="290" y="266" font-size="12" text-anchor="end" fill="#222">MAGN</text>
+<line x1="559.1" y1="262" x2="554.1" y2="262" stroke="#14919b" stroke-width="2"/>
+<circle cx="554.1" cy="262" r="4" fill="#14919b"/>
+<text x="704" y="266" font-size="11" fill="#14919b">-0.0003</text>
+<text x="290" y="292" font-size="12" text-anchor="end" fill="#222">VC</text>
+<line x1="559.1" y1="288" x2="555.2" y2="288" stroke="#14919b" stroke-width="2"/>
+<circle cx="555.2" cy="288" r="4" fill="#14919b"/>
+<text x="704" y="292" font-size="11" fill="#14919b">-0.0002</text>
+<text x="290" y="318" font-size="12" text-anchor="end" fill="#222">POTA</text>
+<line x1="559.1" y1="314" x2="557.8" y2="314" stroke="#14919b" stroke-width="2"/>
+<circle cx="557.8" cy="314" r="4" fill="#14919b"/>
+<text x="704" y="318" font-size="11" fill="#14919b">-0.0001</text>
+<text x="290" y="344" font-size="12" text-anchor="end" fill="#222">SODI</text>
+<line x1="559.1" y1="340" x2="558.7" y2="340" stroke="#14919b" stroke-width="2"/>
+<circle cx="558.7" cy="340" r="4" fill="#14919b"/>
+<text x="704" y="344" font-size="11" fill="#14919b">-0.0000</text>
+<text x="290" y="370" font-size="12" text-anchor="end" fill="#222">CALC</text>
+<line x1="559.1" y1="366" x2="559.4" y2="366" stroke="#14919b" stroke-width="2"/>
+<circle cx="559.4" cy="366" r="4" fill="#14919b"/>
+<text x="704" y="370" font-size="11" fill="#14919b">+0.0000</text>
+</svg>
