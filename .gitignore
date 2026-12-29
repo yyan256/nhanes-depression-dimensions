@@ -1,0 +1,19 @@
+# Raw NHANES data (downloaded via 00_download_nhanes.py)
+data/raw/
+data/*.csv
+*.xpt
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Backups / temporary files
+*.bak
+_*.py
+*.tmp
+
+# Local manuscript submission outputs
+submission/*.docx
